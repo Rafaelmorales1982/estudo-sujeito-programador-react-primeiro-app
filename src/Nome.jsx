@@ -1,7 +1,7 @@
-export default function Nome(){
+export default function Nome({usuario}){
 return (
     <>
-    <h2>Olá Sujeito Programador seja bem vindo Rafael</h2>
+    <h2>Olá Sujeito Programador seja bem vindo <i>{usuario}</i> </h2>
     </>
 )
 }
